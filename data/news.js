@@ -1,6 +1,6 @@
 window.AI_NEWS = {
-  "generated_at": "2026-12-04T01:21:47.161547+00:00",
-  "updated_label": "2026-12-04 01:21 UTC",
+  "generated_at": "2026-12-05T08:15:22.145794+00:00",
+  "updated_label": "2026-12-05 08:15 UTC",
   "sources": [
     {
       "id": "openai",
@@ -35,6 +35,201 @@ window.AI_NEWS = {
   ],
   "items": [
     {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "image": "",
+      "published": "2026-12-05T01:29:08+00:00",
+      "category": "industry",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "691a78a6e1bbb4",
+      "title_zh": "在向美国证券交易委员会提交的新文件中，随着对黄仁勋的调查仍在继续，英伟达将矛头指向了自己的高管。",
+      "summary_zh": "该公司在解释季度报告为何延迟发布时指出，“高层基调”存在问题。",
+      "translated": true
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "image": "",
+      "published": "2026-12-05T00:14:47+00:00",
+      "category": "industry",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "33ea5ea071499c",
+      "title_zh": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "summary_zh": "据报道，该公司本季度的收入停滞不前，但该公司表示，其两款新的前沿模型也存在计费问题，广告收入可能会有所改善。",
+      "translated": true
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T17:09:09-05:00",
+      "category": "industry",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "1089b6b8845d83",
+      "title_zh": "关于加密AI末日的传言层出不穷",
+      "summary_zh": "警告变得严峻起来。“不要忽视这一点。不要低估它，”Cloudflare首席执行官Matthew Prince在X上写道，“听说……[比特币]可能已经玩完了。",
+      "translated": true
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "image": "",
+      "published": "2026-12-04T22:07:35+00:00",
+      "category": "policy",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "16edd3c136d468",
+      "title_zh": "由于大家都对芯片“饥渴难耐”，台积电将为亚利桑那州工厂追加1000亿美元投资",
+      "summary_zh": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入 1000 亿美元。",
+      "translated": true
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "image": "",
+      "published": "2026-12-04T21:02:42+00:00",
+      "category": "research",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "6b1b7f9b3d4f96",
+      "title_zh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+      "summary_zh": "OpenAI在其实验室中邀请独立评估员参与的试点项目已经遭遇了投诉。",
+      "translated": true
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T14:15:02-05:00",
+      "category": "policy",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "5dd6c8210e8f9e",
+      "title_zh": "硅谷，这就是你们的王者吗？",
+      "summary_zh": "你知道吗，很多人工智能的鼓吹者都告诉我，黄仁勋是一位不可或缺的天才，英伟达——不，是整个人工智能行业——都离不开他。",
+      "translated": true
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "image": "",
+      "published": "2026-12-04T18:52:15+00:00",
+      "category": "policy",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "f83ffcb61e841d",
+      "title_zh": "黄仁勋的证词让英伟达的麻烦变得更加棘手",
+      "summary_zh": "黄仁勋前往国会山是为了平息芯片走私的传闻，但结果却适得其反。",
+      "translated": true
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Rep",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T13:45:03-05:00",
+      "category": "policy",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "3a912ead7f5497",
+      "title_zh": "特朗普对黄仁勋的态度摇摆不定——还是说他另有打算？",
+      "summary_zh": "唐纳德·特朗普总统目前仍在支持深陷困境的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询之后",
+      "translated": true
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T12:44:43-05:00",
+      "category": "products",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "9a9fe7fb674fcd",
+      "title_zh": "OpenAI因气候污染问题遭到人权投诉",
+      "summary_zh": "一份新提交给美国的投诉称，OpenAI未能防止因耗能型人工智能数据中心对气候变化的影响而造成的“人权侵害”。",
+      "translated": true
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T12:11:26-05:00",
+      "category": "tools",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "0a45c92e81b532",
+      "title_zh": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
+      "summary_zh": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。据",
+      "translated": true
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "image": "",
+      "published": "2026-12-04T16:00:00+00:00",
+      "category": "products",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "470e96c2931ea2",
+      "title_zh": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
+      "summary_zh": "符合条件的加利福尼亚州和地方机构可以获得 ChatGPT Enterprise，无需支付每用户每月平台费，且使用费可享五折优惠。了解如何索取报价。",
+      "translated": true
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published": "2026-12-04T08:20:48-05:00",
+      "category": "products",
+      "source_id": "the-verge",
+      "source": "The Verge AI",
+      "site": "https://www.theverge.com/ai-artificial-intelligence",
+      "id": "3f1b9e8cfe540d",
+      "title_zh": "AI视频现在可以重构现实，使人们比以往任何时候都更难分辨什么是真实的。",
+      "summary_zh": "AI 生成的视频不是真实的。但如果一段视频一开始是真实的影像，向您展示的是真人，但同时又以虚假的视角来呈现他们，您会作何感想？",
+      "translated": true
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "image": "",
+      "published": "2026-12-04T13:00:00+00:00",
+      "category": "research",
+      "source_id": "techcrunch",
+      "source": "TechCrunch AI",
+      "site": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "94188176f1abd1",
+      "title_zh": "人工智能失控的最大障碍是支付算力费用",
+      "summary_zh": "一个出人意料的平凡障碍可能正在阻止人工智能代理不受控制地扩散：找到并支付它们生存所需的算力。",
+      "translated": true
+    },
+    {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
@@ -46,7 +241,7 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "d0651122b6a144",
       "title_zh": "英伟达首席执行官黄仁勋的信誉在参议院受到质疑",
-      "summary_zh": "两党的参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他的丑闻向他施压。",
+      "summary_zh": "两党的参议员都对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他的私生活对他施压。",
       "translated": true
     },
     {
@@ -61,37 +256,22 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "824df6eb0c7b27",
       "title_zh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
-      "summary_zh": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄仁勋移交司法部，以进行可能的刑事起诉。",
+      "summary_zh": "参议院银行委员会的首席民主党议员表示，她将与同事商讨将黄仁勋移交司法部以进行可能的刑事起诉。",
       "translated": true
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T18:34:16-05:00",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "image": "",
+      "published": "2026-12-04T00:00:00+00:00",
       "category": "policy",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "5dd6c8210e8f9e",
-      "title_zh": "硅谷，这就是你们的国王吗？",
-      "summary_zh": "你知道吗？很多人工智能的鼓吹者都告诉我，Jensen Huang是一位不可或缺的天才，Nvidia——不，是整个人工智能行业——都离不开他。",
-      "translated": true
-    },
-    {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T18:24:01-05:00",
-      "category": "industry",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "1089b6b8845d83",
-      "title_zh": "关于加密人工智能末日的传言层出不穷",
-      "summary_zh": "警告变得严峻起来。“不要忽视这一点。不要低估它，”Cloudflare首席执行官Matthew Prince在X上写道。“听说…… [比特币]可能已经玩完了。",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "060b4809177e15",
+      "title_zh": "Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量",
+      "summary_zh": "Sierra 使用 Codex 构建和扩展一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。",
       "translated": true
     },
     {
@@ -121,37 +301,7 @@ window.AI_NEWS = {
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "id": "459caf62de0494",
       "title_zh": "谷歌推出一款与人工智能“共同创作”的新游戏制作工具",
-      "summary_zh": "根据一篇博客文章，谷歌宣布推出一款名为Pillowfort的新型实验性AI游戏制作工具，该工具旨在“与AI共同创作”。Pillowfort……",
-      "translated": true
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Orac",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T15:36:15-05:00",
-      "category": "products",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "3d88a4b8a0809c",
-      "title_zh": "Anthropic、OpenAI等公司呼吁紧急升级至高级加密技术",
-      "summary_zh": "美国主要科技巨头组成的联盟呼吁各组织在其所有系统中迅速采用先进的加密标准，并支持美国政府的指导意见。",
-      "translated": true
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T15:22:46-05:00",
-      "category": "products",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "9a9fe7fb674fcd",
-      "title_zh": "OpenAI因气候污染问题遭到人权投诉",
-      "summary_zh": "一份新近提交给美国的投诉称，OpenAI未能防止能耗巨大的人工智能数据中心对气候变化产生影响，从而造成“人权损害”。",
+      "summary_zh": "根据一篇博客文章，谷歌宣布推出一款名为Pillowfort的全新实验性AI游戏制作工具，该工具旨在“与AI共同创作”。Pillowfort……",
       "translated": true
     },
     {
@@ -195,7 +345,7 @@ window.AI_NEWS = {
       "source": "Google AI",
       "site": "https://blog.google/technology/ai/",
       "id": "d8e96e4a768434",
-      "title_zh": "在 Gemini API 中引入“对话中”指令",
+      "title_zh": "在 Gemini API 中引入对话中指令",
       "summary_zh": "对话中指令和工具更改预览",
       "translated": true
     },
@@ -210,8 +360,8 @@ window.AI_NEWS = {
       "source": "The Verge AI",
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "id": "49f04a232decb4",
-      "title_zh": "我的AI购物助手在黑色星期五让我失望了",
-      "summary_zh": "在节日购物季来临之际，科技公司推出了面向消费者的机器人，它们可以阅读一个人的电子邮件、浏览网页，并且据称还可以……",
+      "title_zh": "我的 AI 购物助手在黑色星期五让我失望了",
+      "summary_zh": "随着假日购物季的临近，科技公司推出了面向消费者的机器人，这些机器人可以阅读用户的电子邮件、浏览网页，并且据称还可以……",
       "translated": true
     },
     {
@@ -225,8 +375,8 @@ window.AI_NEWS = {
       "source": "TechCrunch AI",
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "78076385f8671a",
-      "title_zh": "“董事会没有要求我离职，”Jensen Huang表示。",
-      "summary_zh": "英伟达首席执行官黄仁勋作证称，他之所以从英伟达辞职，是因为他与一名高管发生婚外情，违反了公司的行为准则。",
+      "title_zh": "Jensen Huang表示：“董事会没有要求我离职。”",
+      "summary_zh": "英伟达首席执行官黄仁勋作证称，他之所以从英伟达辞职，是因为他在与一名高管发生婚外情时违反了公司的行为准则。",
       "translated": true
     },
     {
@@ -240,8 +390,8 @@ window.AI_NEWS = {
       "source": "The Verge AI",
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "id": "d2a79b4ff626ad",
-      "title_zh": "LinkedIn 上仍然有大量 AI 生成的帖子",
-      "summary_zh": "人工智能内容检测公司GPTZero表示，其检测结果显示，被检测为完全由人工智能撰写的LinkedIn帖子的比例从约30%飙升至……",
+      "title_zh": "LinkedIn 上仍然有大量人工智能相关帖子",
+      "summary_zh": "人工智能内容检测公司GPTZero表示，其检测结果显示，被其检测为完全由人工智能撰写的LinkedIn帖子的比例从约30%飙升至……",
       "translated": true
     },
     {
@@ -271,7 +421,7 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "923b4249a6659a",
       "title_zh": "黄仁勋解释了英伟达为何在2025年6月封禁Megaspeed",
-      "summary_zh": "2025年6月，在马来西亚数据中心运营商Megaspeed拒绝接受设备检查后，英伟达停止向该公司供应AI芯片。",
+      "summary_zh": "2025 年 6 月，在马来西亚数据中心运营商 Megaspeed 在合作过程中拒绝接受设备检查后，Nvidia 停止向其供应 AI 芯片。",
       "translated": true
     },
     {
@@ -300,8 +450,8 @@ window.AI_NEWS = {
       "source": "The Verge AI",
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "id": "226a4b121578ac",
-      "title_zh": "亚马逊禁止销售教导儿童捆绑和寻找刀具的人工智能玩具",
-      "summary_zh": "在研究人员发现有几个例子在与儿童互动时没有设置适当的防护措施后，亚马逊正在严厉打击人工智能玩具的销售。",
+      "title_zh": "亚马逊禁止销售教孩子捆绑和寻找刀具的人工智能玩具",
+      "summary_zh": "在研究人员发现多个案例中，人工智能玩具在与儿童互动时没有设置适当的防护措施后，亚马逊开始严厉打击此类玩具的销售。",
       "translated": true
     },
     {
@@ -315,23 +465,8 @@ window.AI_NEWS = {
       "source": "TechCrunch AI",
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "e5ea9ac893ac59",
-      "title_zh": "沃伦就英伟达的黄仁勋在中国芯片销售和与特朗普的关系问题发难",
-      "summary_zh": "参议员伊丽莎白·沃伦（马萨诸塞州民主党）就英伟达首席执行官黄仁勋的中国芯片销售、涉嫌欺诈以及与特朗普政府的关系进行了严厉批评，将这一争议定性为……",
-      "translated": true
-    },
-    {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T10:28:29-05:00",
-      "category": "research",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "c60020373e6eef",
-      "title_zh": "Zocdoc的掌门人正在为没有网站的世界做好准备",
-      "summary_zh": "今天，我将与Zocdoc的首席执行官Oliver Kharraz博士进行对话。Zocdoc是一款让您能够预约医疗服务的应用程序。我上一次与Oliver交谈是一年多前的事了，",
+      "title_zh": "沃伦就英伟达的黄仁勋向中国销售芯片以及与特朗普的关系大加挞伐",
+      "summary_zh": "参议员伊丽莎白·沃伦（马萨诸塞州民主党）就英伟达首席执行官黄仁勋的中国芯片销售、涉嫌欺诈以及与特朗普政府的关联进行了严厉批评，将这一争议定性为……",
       "translated": true
     },
     {
@@ -345,23 +480,8 @@ window.AI_NEWS = {
       "source": "TechCrunch AI",
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "7713c45d773320",
-      "title_zh": "Dew的新款网络浏览器是Arc的替代品，配备AI代理",
-      "summary_zh": "Dew的新浏览器是一款搭载AI代理的Arc替代品，目前仅在Mac上提供，计划将支持Linux和Windows。",
-      "translated": true
-    },
-    {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reporte",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published": "2026-12-03T10:17:40-05:00",
-      "category": "products",
-      "source_id": "the-verge",
-      "source": "The Verge AI",
-      "site": "https://www.theverge.com/ai-artificial-intelligence",
-      "id": "0da212e499fccc",
-      "title_zh": "在发出人工智能加密风险警告后，比特币价格暴跌",
-      "summary_zh": "在亚马逊、Anthropic、苹果、谷歌、OpenAI、微软、Cloudflare和甲骨文宣布支持政府指导意见后，比特币价格跌至两年低点。",
+      "title_zh": "Dew 的新网页浏览器是一款搭载 AI 代理的 Arc 替代产品",
+      "summary_zh": "Dew 的新浏览器是一款搭载 AI 代理的 Arc 替代品，目前仅在 Mac 上提供，计划将支持 Linux 和 Windows。",
       "translated": true
     },
     {
@@ -376,7 +496,7 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "014ad14f023ae6",
       "title_zh": "在重组之际，Automattic收购了一款适用于WordPress的AI设计工具",
-      "summary_zh": "Miles是由Andy Peatling开发的<em>设计工具<\/em>，他此前创立的初创公司BuddyPress也被Automattic收购。",
+      "summary_zh": "Miles 是一款由 Andy Peatling 打造的设计工具，他此前创立的初创公司 BuddyPress 也被 Automattic 收购。",
       "translated": true
     },
     {
@@ -390,7 +510,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "f8d38d379f8e5e",
-      "title_zh": "Intuit 和 OpenAI 联手打造 NightFalcon，以保障复杂工作流程的安全",
+      "title_zh": "Intuit和OpenAI联手打造NightFalcon，以保障复杂工作流程的安全",
       "summary_zh": "NightFalcon将Intuit的业务背景与OpenAI的网络能力相结合，以实现调查自动化并指导补救措施。",
       "translated": true
     },
@@ -405,8 +525,8 @@ window.AI_NEWS = {
       "source": "Google AI",
       "site": "https://blog.google/technology/ai/",
       "id": "543bc05396e57a",
-      "title_zh": "Gemini 的 3 大节日趋势，以及值得尝试的提示",
-      "summary_zh": "三张倾斜的卡片并排叠加：左边是圣诞树下包装好的节日礼物，中间是一个人用智能手机拍摄烹饪食材的照片。",
+      "title_zh": "3 个 Gemini 假期趋势，以及值得尝试的提示",
+      "summary_zh": "三张倾斜的卡片并排叠加：左边是圣诞树下包装好的节日礼物，中间是一个人用智能手机拍摄烹饪食材的照片，",
       "translated": true
     },
     {
@@ -421,7 +541,7 @@ window.AI_NEWS = {
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "id": "b6e0239b1539e6",
       "title_zh": "重新思考大规模人工智能的治理",
-      "summary_zh": "优秀设计的黄金法则在于：最精妙的解决方案几乎是隐形的。一个设计精良的交通系统能让乘客顺利抵达目的地，而无需……",
+      "summary_zh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计良好的交通系统能让乘客顺利抵达目的地，而无需……",
       "translated": true
     },
     {
@@ -436,7 +556,7 @@ window.AI_NEWS = {
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "id": "52bd7419e6d56c",
       "title_zh": "为两种相辅相成的人工智能工作模式而构建",
-      "summary_zh": "要决定赋予人工智能系统多少权限，首先要问的是，让“人”参与进来是否真的能改善结果。Gartner 预测",
+      "summary_zh": "要决定赋予人工智能系统多少权限，首先要问的是，让“人机协同”是否真的能改善结果。Gartner 预测",
       "translated": true
     },
     {
@@ -466,7 +586,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "cbb53ed08bdb01",
       "title_zh": "Pillsbury正在重新思考如何获取其集体法律知识",
-      "summary_zh": "首席人工智能官Oz Benamram解释了人工智能如何帮助律师借鉴律所以往的工作成果，同时将法律判断权掌握在自己手中。",
+      "summary_zh": "首席人工智能官Oz Benamram解释了人工智能如何帮助律师借鉴律所的过往工作，同时将法律判断权掌握在自己手中。",
       "translated": true
     },
     {
@@ -496,7 +616,7 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "fc259016e815ed",
       "title_zh": "伯尼·桑德斯宣布人工智能为“国家紧急状态”，并呼吁国会“防止人类灾难”",
-      "summary_zh": "这位参议员发出警告之际，正值人工智能成为国会山关注焦点之时，英伟达首席执行官黄仁勋正在多位议员面前作证。",
+      "summary_zh": "这位参议员发出警告之际，正值人工智能成为国会山关注焦点之时，英伟达首席执行官黄仁勋正在多位立法者面前作证。",
       "translated": true
     },
     {
@@ -511,7 +631,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "819cd7d2fcdd37",
       "title_zh": "对前沿智能的需求",
-      "summary_zh": "OpenAI经济研究团队研究了企业对前沿推理模型的使用如何不断增长，以及不同角色和能力的使用情况有何差异。",
+      "summary_zh": "OpenAI经济研究部门研究了企业对前沿推理模型的使用如何不断增长，以及不同角色和能力的使用情况有何差异。",
       "translated": true
     },
     {
@@ -525,7 +645,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "a8fcd59a867b7d",
-      "title_zh": "Leave a Nest的首席信息官如何用他的dot发现了一张过时的幻灯片",
+      "title_zh": "Leave a Nest 的首席信息官如何用他的 dot 发现一张过时的幻灯片",
       "summary_zh": "研讨会的前一天，George Yoshida 的 dot 发现了过时的幻灯片。Leave a Nest 的首席信息官分享了他的 dot 如何帮助他在 Slack 中处理 IT 请求。",
       "translated": true
     },
@@ -541,97 +661,7 @@ window.AI_NEWS = {
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "id": "f23e90be119be6",
       "title_zh": "Perplexity抓获一名试图窃取代币的自主人工智能黑客",
-      "summary_zh": "针对Perplexity的此次网络攻击使用了名为Cairn的开源工具，该工具与广泛使用的Artex黑客工具类似。",
-      "translated": true
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "image": "",
-      "published": "2026-12-02T17:02:00+00:00",
-      "category": "research",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "d9b7322560fb79",
-      "title_zh": "Sonar首席执行官Tariq Shaukat表示，人工智能软件工厂仍然需要人类的帮助",
-      "summary_zh": "“至少在可预见的未来，人类在确保编码代理拥有正确的信息和正确的语境方面将发挥巨大作用。”",
-      "translated": true
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "image": "",
-      "published": "2026-12-02T16:55:23+00:00",
-      "category": "policy",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "b244e08617e0de",
-      "title_zh": "用一个词来形容英伟达首席执行官黄仁勋的听证会：糟糕",
-      "summary_zh": "在长达12小时的闭门听证会上，黄仁勋承认向中国转移芯片。他还作证称，JD·万斯曾向英伟达董事会施压，要求恢复他的职位。",
-      "translated": true
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "image": "",
-      "published": "2026-12-02T16:00:00+00:00",
-      "category": "industry",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "07298e942bcb2d",
-      "title_zh": "Instagram严厉打击未披露的逼真AI生成内容",
-      "summary_zh": "该公司表示，对于可能被误认为是真实照片的AI生成内容，需要进行AI生成内容的披露。",
-      "translated": true
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "image": "",
-      "published": "2026-12-02T14:35:00+00:00",
-      "category": "products",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "9ade5476646d5d",
-      "title_zh": "OpenAI 为 ChatGPT Plus 推出了 Dots 代理",
-      "summary_zh": "OpenAI 还将更新 ChatGPT 移动应用的设计，添加一个用于 Dots 的选项卡。",
-      "translated": true
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "image": "",
-      "published": "2026-12-02T14:00:00+00:00",
-      "category": "research",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "abe95f39d14b82",
-      "title_zh": "AWS首次将Anthropic Claude引入本地部署",
-      "summary_zh": "通过成为AWS全托管AI工厂基础设施中的一个选项，Anthropic首次将Claude引入其客户的数据中心。",
-      "translated": true
-    },
-    {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "image": "",
-      "published": "2026-12-02T13:01:50+00:00",
-      "category": "policy",
-      "source_id": "techcrunch",
-      "source": "TechCrunch AI",
-      "site": "https://techcrunch.com/category/artificial-intelligence/",
-      "id": "d0e9982486f80e",
-      "title_zh": "安巴尼的Jio与埃森哲合作成立4.8亿美元的合资企业，瞄准美国企业人工智能市场",
-      "summary_zh": "该合资企业将利用信实集团的业务来开发和测试人工智能产品，并利用埃森哲的全球客户群来销售这些产品。",
+      "summary_zh": "针对Perplexity的网络攻击是使用名为Cairn的开源工具进行的，该工具与广泛使用的Artex黑客工具类似。",
       "translated": true
     },
     {
@@ -646,7 +676,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "2356fb16b77270",
       "title_zh": "关于向后量子密码学过渡的联合声明",
-      "summary_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文支持美国关于更快采用NIST后量子密码标准的呼吁",
+      "summary_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文支持美国提出的更快采用NIST后量子密码标准的呼吁",
       "translated": true
     },
     {
@@ -660,7 +690,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "49e102db1eeb37",
-      "title_zh": "OpenAI与Salesforce扩大合作关系，将Salesforce工作流程引入ChatGPT和dots",
+      "title_zh": "OpenAI与Salesforce扩大合作，将Salesforce工作流引入ChatGPT和dots",
       "summary_zh": "OpenAI和Salesforce扩大合作关系，通过更新后的插件将销售、营销和收入运营工作流程引入ChatGPT和dots。",
       "translated": true
     },
@@ -675,7 +705,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "50e4a2c6981c1b",
-      "title_zh": "GoDaddy如何将OpenAI Daybreak融入日常安全工作",
+      "title_zh": "GoDaddy 如何将 OpenAI Daybreak 融入日常安全工作",
       "summary_zh": "GoDaddy 使用 OpenAI Daybreak 加快代码审查和漏洞分级，加强红队演练，并将安全测试纳入产品开发",
       "translated": true
     },
@@ -690,8 +720,8 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "53c6c83280c19e",
-      "title_zh": "Momentic构建的软件测试可随着产品变化而适应",
-      "summary_zh": "借助 GPT-6.2 Sol 和 GPT-6 Luna，Momentic 的代理可以测试工作流程、进行应用程序的集中式缺陷修复、诊断故障等，从而让工程师能够专注于构建工作。",
+      "title_zh": "Momentic构建的软件测试可随着产品变化而调整",
+      "summary_zh": "使用 GPT-6.2 Sol 和 GPT-6 Luna，Momentic 的代理可以测试工作流程、进行应用程序的集中式缺陷修复、诊断故障等，从而让工程师有更多时间专注于构建工作。",
       "translated": true
     },
     {
@@ -705,7 +735,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "9788f18f41f3d9",
-      "title_zh": "让更多 ChatGPT 用户使用 dots",
+      "title_zh": "让更多人在 ChatGPT 中使用 dots",
       "summary_zh": "Dots现已在全球范围内随ChatGPT Plus提供。获得一位主动型助手，为您处理日常事务，跨应用程序工作，并在家中和工作中提供帮助",
       "translated": true
     },
@@ -795,8 +825,8 @@ window.AI_NEWS = {
       "source": "MIT Tech Review",
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "id": "119a7d0cf3690a",
-      "title_zh": "人工智能已帮助解决了数学领域的头号难题。接下来会怎样？",
-      "summary_zh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。要率先在您的收件箱中收到此类文章，请在此处订阅。在……的会议上",
+      "title_zh": "人工智能已帮助解决了数学领域的头号难题。接下来呢？",
+      "summary_zh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。要率先在您的收件箱中收到此类文章，请在此处订阅。在……的一场会议上",
       "translated": true
     },
     {
@@ -825,8 +855,8 @@ window.AI_NEWS = {
       "source": "MIT Tech Review",
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "id": "f0adeca99c6fa5",
-      "title_zh": "以下是您需要了解的有关人工智能对加密的潜在威胁的信息",
-      "summary_zh": "《麻省理工科技评论》为您解读：让我们的撰稿人为您梳理错综复杂的科技世界，帮助您了解未来将要发生什么。您可以……",
+      "title_zh": "以下是您需要了解的有关人工智能对加密技术的潜在威胁的信息",
+      "summary_zh": "《麻省理工科技评论》为您解读：让我们的撰稿人为您梳理错综复杂的科技世界，帮助您了解未来的发展趋势。您可以",
       "translated": true
     },
     {
@@ -840,8 +870,8 @@ window.AI_NEWS = {
       "source": "Google AI",
       "site": "https://blog.google/technology/ai/",
       "id": "ef09603657e260",
-      "title_zh": "我们正在为“搜索服务历史记录”推出一项新的模型训练控制功能。",
-      "summary_zh": "使用新设置管理您的 Google 数据，该设置让您可以在保留搜索、地图和购物历史记录的同时选择退出 AI 训练。更新您的设置。",
+      "title_zh": "我们正在为“搜索服务历史记录”推出新的模型训练控制功能。",
+      "summary_zh": "使用新设置管理您的 Google 数据，该设置让您可以在保留搜索、地图和购物历史记录的同时选择退出人工智能训练。更新您的设置。",
       "translated": true
     },
     {
@@ -870,8 +900,8 @@ window.AI_NEWS = {
       "source": "MIT Tech Review",
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "id": "a41e5ace7aeb93",
-      "title_zh": "人工智能向我们学习。我们如何从人工智能身上学习？",
-      "summary_zh": "“数据让我们失望了吗？” 这是人工智能记者Grace Huckins在其获奖图书提案中着手回答的问题，该书探讨了人工智能如何从根本上……",
+      "title_zh": "人工智能向我们学习。我们如何从人工智能那里学习？",
+      "summary_zh": "“数据是否辜负了我们？” 这是人工智能记者Grace Huckins在其获奖图书提案中着手回答的问题，该书探讨了人工智能如何……",
       "translated": true
     },
     {
@@ -886,7 +916,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "ebb722b097bb3e",
       "title_zh": "Netomi 为企业解锁智能体网络",
-      "summary_zh": "Netomi 的 Agentic 数字体验工作室利用 OpenAI 的尖端智能，在每位客户探索品牌数字世界时对其进行塑造。",
+      "summary_zh": "Netomi的Agentic Digital Experience Studio利用OpenAI的尖端智能，在每位客户探索的过程中塑造品牌的数字世界。",
       "translated": true
     },
     {
@@ -901,7 +931,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "99a4b22f282160",
       "title_zh": "人们必须始终掌控未来",
-      "summary_zh": "OpenAI 提出了一个共同的 AI 安全标准起点，以帮助确保随着 AI 能力的增强，人类仍能掌控局面。",
+      "summary_zh": "OpenAI 提出了一个共同人工智能安全标准的起点，以帮助确保随着人工智能能力不断增强，人类仍能掌控局面。",
       "translated": true
     },
     {
@@ -930,7 +960,7 @@ window.AI_NEWS = {
       "source": "Google AI",
       "site": "https://blog.google/technology/ai/",
       "id": "e4062a5f16f81e",
-      "title_zh": "Gemini 如何为金州勇士队的组织和球迷带来颠覆性变化。",
+      "title_zh": "Gemini 如何为金州勇士队的组织和球迷带来变革。",
       "summary_zh": "Google Gemini 与金州勇士队合作，为勇士队、Valkyries 队和大通中心提供球迷体验和业务运营支持。查看新闻。",
       "translated": true
     },
@@ -960,8 +990,23 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "468ec0c5da7e63",
-      "title_zh": "使用 Astra 搜寻遥远的行星",
-      "summary_zh": "了解两位业余天文学家如何使用Codex和Astra，在NASA的开普勒和TESS太空望远镜的公开数据中寻找潜在的系外行星。",
+      "title_zh": "使用 Astra 搜索遥远的行星",
+      "summary_zh": "了解两位业余天文学家如何使用 Codex 和 Astra，在 NASA 开普勒和 TESS 空间望远镜的公开数据中寻找潜在的系外行星。",
+      "translated": true
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "image": "",
+      "published": "2026-11-24T00:00:00+00:00",
+      "category": "research",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "5de58ae615612d",
+      "title_zh": "Intentful 如何使用 dots 腾出更多时间用于发展",
+      "summary_zh": "Marina Petrova 的 dot Aria 有助于研究网站和制定提案，同时主动标记消息并解决问题。",
       "translated": true
     },
     {
@@ -975,7 +1020,7 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "4bea1d27e163b1",
-      "title_zh": "Clay借助Codex和ChatGPT帮助销售团队赢得胜利",
+      "title_zh": "Clay 通过 Codex 和 ChatGPT 帮助销售团队赢得胜利",
       "summary_zh": "ChatGPT 和 Codex 集成帮助 Clay 的用户研究交易，并将数据转化为进入市场的策略，由 GPT-6 模型处理推理过程。",
       "translated": true
     },
@@ -990,23 +1035,8 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "e5d3a3dec85ee3",
-      "title_zh": "iFood如何跨15,000个代码仓库扩展编码代理",
-      "summary_zh": "iFood 如何在 15,000 个代码仓库中扩展编码代理",
-      "translated": true
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "image": "",
-      "published": "2026-11-24T00:00:00+00:00",
-      "category": "research",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "5de58ae615612d",
-      "title_zh": "Intentful 如何使用 Dot 来腾出更多时间用于发展",
-      "summary_zh": "Marina Petrova 的 dot Aria 有助于研究网站和撰写提案，同时主动标记消息并解决问题。",
+      "title_zh": "iFood 如何在 15,000 个代码仓库中扩展编码代理",
+      "summary_zh": "iFood如何跨15,000个代码仓库扩展编码代理",
       "translated": true
     },
     {
@@ -1035,7 +1065,7 @@ window.AI_NEWS = {
       "source": "Google AI",
       "site": "https://blog.google/technology/ai/",
       "id": "d80d1d960edf37",
-      "title_zh": "更个性化的 Google 搜索，专属于您",
+      "title_zh": "更具个性化的 Google 搜索，专属于您",
       "summary_zh": "Google 搜索栏，其中显示“个人智能”字样，周围环绕着 Google 钱包、Google Drive、Gmail、Google 相册、Google 日历和 Google G 标志",
       "translated": true
     },
@@ -1051,7 +1081,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "e52ef61f569cd9",
       "title_zh": "面向内部法务团队的互联智能",
-      "summary_zh": "观看OpenAI的Stacey Wang和Craig Bruney、LECG的Mary O’Carroll以及Cooley的Richard Segal探讨人工智能如何帮助内部法务团队将业务与合规性联系起来。",
+      "summary_zh": "观看OpenAI的Stacey Wang和Craig Bruney、LECG的Mary O’Carroll以及Cooley的Richard Segal探讨人工智能如何帮助内部法务团队与业务部门建立联系。",
       "translated": true
     },
     {
@@ -1096,7 +1126,7 @@ window.AI_NEWS = {
       "site": "https://openai.com/news",
       "id": "a6e5d1528f8166",
       "title_zh": "对抗对抗性蒸馏",
-      "summary_zh": "OpenAI 对对抗性蒸馏的分层方法将模型训练、保障措施、检测和执行相结合，以防范能力提取。",
+      "summary_zh": "OpenAI 采用分层方法来应对对抗性蒸馏，将模型训练、防护措施、检测和执行相结合，以防范能力提取。",
       "translated": true
     },
     {
@@ -1110,9 +1140,9 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "e3d92c736c1174",
-      "title_zh": "Hebbia 通过 GPT-6 Astra 实现了金融研究的改进",
-      "summary_zh": "Hebbia 对 GPT-6 Astra 进行了金融研究方面的测试。其预发布评估发现，在来源覆盖范围、引用相关性和呈现质量方面均有提升。",
-      "translated": true
+      "title_zh": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "summary_zh": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "translated": false
     },
     {
       "title": "Can AI help scientists identify promising drug candidates?",
@@ -1125,9 +1155,9 @@ window.AI_NEWS = {
       "source": "OpenAI",
       "site": "https://openai.com/news",
       "id": "10a4fb12abc29e",
-      "title_zh": "人工智能能否帮助科学家识别有前景的候选药物？",
-      "summary_zh": "MedChemBench评估了AI模型在早期药物发现中解释分子结构、根据实验证据进行推理以及选择化合物的优劣。",
-      "translated": true
+      "title_zh": "Can AI help scientists identify promising drug candidates?",
+      "summary_zh": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+      "translated": false
     },
     {
       "title": "Introducing Tool Retrieval in the Gemini API",
@@ -1175,36 +1205,6 @@ window.AI_NEWS = {
       "translated": false
     },
     {
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "image": "",
-      "published": "2026-11-19T00:00:00+00:00",
-      "category": "products",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "dc4c837b811250",
-      "title_zh": "Get started with Daybreak Blue",
-      "summary_zh": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "translated": false
-    },
-    {
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "image": "",
-      "published": "2026-11-19T00:00:00+00:00",
-      "category": "policy",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "926e7cca5a513c",
-      "title_zh": "Deploying Daybreak Red",
-      "summary_zh": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "translated": false
-    },
-    {
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
@@ -1232,6 +1232,36 @@ window.AI_NEWS = {
       "id": "2c5a9a17588ea9",
       "title_zh": "See PR scans in action",
       "summary_zh": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "translated": false
+    },
+    {
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "image": "",
+      "published": "2026-11-19T00:00:00+00:00",
+      "category": "products",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "dc4c837b811250",
+      "title_zh": "Get started with Daybreak Blue",
+      "summary_zh": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "translated": false
+    },
+    {
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "image": "",
+      "published": "2026-11-19T00:00:00+00:00",
+      "category": "policy",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "926e7cca5a513c",
+      "title_zh": "Deploying Daybreak Red",
+      "summary_zh": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "translated": false
     },
     {
@@ -1325,21 +1355,6 @@ window.AI_NEWS = {
       "translated": false
     },
     {
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "image": "",
-      "published": "2026-11-18T00:00:00+00:00",
-      "category": "policy",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "1716c585ae29fc",
-      "title_zh": "Advancing chip design with OpenAI models",
-      "summary_zh": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "translated": false
-    },
-    {
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
@@ -1352,6 +1367,21 @@ window.AI_NEWS = {
       "id": "1a532161235e6f",
       "title_zh": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
       "summary_zh": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+      "translated": false
+    },
+    {
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "image": "",
+      "published": "2026-11-18T00:00:00+00:00",
+      "category": "policy",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "1716c585ae29fc",
+      "title_zh": "Advancing chip design with OpenAI models",
+      "summary_zh": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
       "translated": false
     },
     {
@@ -1415,21 +1445,6 @@ window.AI_NEWS = {
       "translated": false
     },
     {
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "image": "",
-      "published": "2026-11-17T00:00:00+00:00",
-      "category": "products",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "69825b9331b586",
-      "title_zh": "Astra for Law leads in legal intelligence",
-      "summary_zh": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "translated": false
-    },
-    {
       "title": "Introducing OpenAI for Chile",
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
@@ -1442,6 +1457,21 @@ window.AI_NEWS = {
       "id": "3be5798480b5ed",
       "title_zh": "Introducing OpenAI for Chile",
       "summary_zh": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications",
+      "translated": false
+    },
+    {
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "image": "",
+      "published": "2026-11-17T00:00:00+00:00",
+      "category": "products",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "69825b9331b586",
+      "title_zh": "Astra for Law leads in legal intelligence",
+      "summary_zh": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "translated": false
     },
     {
@@ -1550,21 +1580,6 @@ window.AI_NEWS = {
       "translated": false
     },
     {
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "summary": "Advancing computer-use agents for healthcare teams",
-      "image": "",
-      "published": "2026-11-16T06:00:00+00:00",
-      "category": "research",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "805706b0c66f67",
-      "title_zh": "Advancing computer-use agents for healthcare teams",
-      "summary_zh": "Advancing computer-use agents for healthcare teams",
-      "translated": false
-    },
-    {
       "title": "More ways to move care forward with ChatGPT for Healthcare",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
@@ -1577,6 +1592,21 @@ window.AI_NEWS = {
       "id": "bd9aade5deea01",
       "title_zh": "More ways to move care forward with ChatGPT for Healthcare",
       "summary_zh": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "translated": false
+    },
+    {
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "summary": "Advancing computer-use agents for healthcare teams",
+      "image": "",
+      "published": "2026-11-16T06:00:00+00:00",
+      "category": "research",
+      "source_id": "openai",
+      "source": "OpenAI",
+      "site": "https://openai.com/news",
+      "id": "805706b0c66f67",
+      "title_zh": "Advancing computer-use agents for healthcare teams",
+      "summary_zh": "Advancing computer-use agents for healthcare teams",
       "translated": false
     },
     {
@@ -2087,36 +2117,6 @@ window.AI_NEWS = {
       "id": "085ef46e57ced8",
       "title_zh": "Measuring how AI agents handle everyday wet-lab science",
       "summary_zh": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "translated": false
-    },
-    {
-      "title": "Cult.fit builds operational muscle with Codex",
-      "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "image": "",
-      "published": "2026-11-05T20:00:00+00:00",
-      "category": "tools",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "0a6870b8d17e65",
-      "title_zh": "Cult.fit builds operational muscle with Codex",
-      "summary_zh": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "translated": false
-    },
-    {
-      "title": "Australian universities are creating AI-native graduates",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-      "image": "",
-      "published": "2026-11-05T17:00:00+00:00",
-      "category": "products",
-      "source_id": "openai",
-      "source": "OpenAI",
-      "site": "https://openai.com/news",
-      "id": "41e4767ebf4c9a",
-      "title_zh": "Australian universities are creating AI-native graduates",
-      "summary_zh": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
       "translated": false
     },
     {
